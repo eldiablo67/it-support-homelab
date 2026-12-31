@@ -1,8 +1,8 @@
 # Screenshot Evidence Checklist
 
-Status: Image files have not yet been uploaded. The names below are proposed destination filenames, not links to existing images.
+Status: All 5 image files are in this folder.
 
-| Proposed filename | Evidence | Original screenshot |
+| Filename | Evidence | Original screenshot |
 | --- | --- | --- |
 | 01-baseline.jpg | Working DNS configuration and dotted baseline lookup | Screenshot-2026-10-25-at-2.36.23-AM-4.jpg |
 | 02-incorrect-dns.jpg | DNS server set to 192.0.2.1 | Screenshot-2026-10-25-at-2.43.50-AM-6.jpg |
